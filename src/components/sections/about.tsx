@@ -19,18 +19,19 @@ export const About = () => {
 
             <CardContent className="p-0">
               <p className="text-slate-300 leading-relaxed text-lg">
-                I am a final year <strong>Software Engineering</strong> student at{" "}
+                I am a motivated fresh graduate with a Bachelor's degree in{" "}
+                <strong>Software Engineering</strong> from{" "}
                 <span className="text-cyan-200">
                   Universiti Malaysia Pahang Al-Sultan Abdullah
                 </span>
-                , driven by a deep passion for <strong>Agentic AI</strong> and its
-                applications in FinTech. My work centers on building intelligent
-                systems capable of autonomous reasoning and complex
+                , driven by a deep passion for <strong>Agentic AI</strong> and
+                its applications in FinTech. My work centers on building
+                intelligent systems capable of autonomous reasoning and complex
                 problem-solving. Whether I am fine-tuning{" "}
-                <strong>Computer Vision</strong> models for deepfake detection or
-                enabling LLMs to autonomously analyze real-time stock market data
-                , I am dedicated to translating theoretical AI into practical,
-                high-impact solutions.
+                <strong>Computer Vision</strong> models for deepfake detection
+                or enabling LLMs to autonomously analyze real-time stock market
+                data , I am dedicated to translating theoretical AI into
+                practical, high-impact solutions.
               </p>
             </CardContent>
           </Card>

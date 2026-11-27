@@ -35,8 +35,8 @@ export const Hero = () => {
           </h1>
         </div>
         <p className="text-lg md:text-2xl text-slate-300 max-w-2xl mx-auto font-normal opacity-0 animate-[fade-in-up_0.8s_ease-out_0.3s_forwards]">
-          Software Engineering Student from Universiti Malaysia Pahang Al-Sultan
-          Abdullah, who is currently{" "}
+          Fresh graduate in Software Engineering from Universiti Malaysia Pahang
+          Al-Sultan Abdullah, who is currently{" "}
           <span className="text-cyan-200">seeking for full time job</span> in
           related to <span className="text-cyan-200">AI, LLMs</span>, and{" "}
           <span className="text-cyan-200">Computer Vision</span>.
